@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    
+</head>
+<body>
+
+    <style>
+        @keyframes loop-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-loop-scroll {
+  display: flex;
+  white-space: nowrap;
+  animation: loop-scroll 40s linear infinite;
+}
+
+.lists{
+    width: 100%;
+    margin-bottom:1rem;
+    padding: 6rem;
+}
+
+.list{
+    columns: 300px;
+}
+
+
+    </style>
+   
+   <section class="flex justify-between items-center space-x-6 bg-black p-4">
+    <div>
+        <img src="1-removebg-preview.png" alt="Logo" class="w-[5rem]">
+    </div>
+
+    <div class="flex">
+        <ul class="hidden md:flex space-x-6 text-white pr-8">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Tournment</a></li>
+            <li><a href="#">Gallery</a></li>
+        </ul>
+
+        <button class="md:hidden text-white focus:outline-none" id="menu-btn">
+            <i class="fa-solid fa-bars" id="open-icon"></i>
+            <!-- <i class="sm:hidden fa-solid fa-xmark text-2xl hidden active" id="close-icon"></i> -->
+        </button>
+    </div>
+</section>
+
+<!-- Mobile Dropdown Menu -->
+<div class="hidden absolute top-16 left-0 w-full bg-black bg-opacity-90 text-white flex flex-col items-center py-4 space-y-4 md:hidden z-50" id="mobile-menu">
+    <ul class="space-y-2 text-center">
+        <li><a href="#" class="hover:text-red-400">Home</a></li>
+        <li><a href="#" class="hover:text-red-400">About</a></li>
+        <li><a href="#" class="hover:text-red-400">Shop</a></li>
+        <li><a href="#" class="hover:text-red-400">Tournment</a></li>
+        <li><a href="#" class="hover:text-red-400">Gallery</a></li>
+    </ul>
+</div>
+   
+    <section class="background">
+        <div id="slider" class="bg-[url('banner1.jpg')] bg-cover bg-center h-[600px]">
+    
+        <div id="slider-heading" class="p-8 pt-50 text-6xl text-white pl-[31rem] font-bold">
+            <h1 class="text-xl">
+                Unveil the radiance <br> of your skin.
+            </h1>
+        </div>
+
+        <div id="slider-description" class="p-4 pt-1 pl-[20rem] text-2xl">
+                <p class="">Crafted with clean, non-toxic ingredients, our products <br> are designed for all.</p>
+               <p class="pt-6 font-bold text-2xl pb-5">Starting at 10% discount</p>
+
+        </div>
+            
+        <!-- <div class="pl-[35rem]">
+
+            <button class=" bg-black text-white py-3 px-4 rounded hover:bg-blue-700 transition duration-300"> Shop Now</button>
+
+        </div> -->
+          
+    
+          <div class="flex justify-center space-x-6 pt-[10rem]">
+          <button class="prev"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="next"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    
+        </div>
+    
+     </section>
+
+     <section class="overflow-hidden pt-10">
+        <div class="flex space-x-16 animate-loop-scroll w-max">
+            <div class="flex space-x-16">
+                <img loading="lazy" src="big.jpg" alt="" class="h-[13rem] aspect-[1.11] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="ea.png" alt="" class="h-[13rem] aspect-square object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="gameloft.png" alt="" class="h-[13rem] aspect-[0.94] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="fifa.jpg" alt="" class="h-[13rem] aspect-[0.94] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="NBA.png" alt="" class="h-[13rem] aspect-[0.82] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="psp.jpg" alt="" class="h-[13rem] aspect-[0.93] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="unity.jpg" alt="" class="h-[13rem] aspect-[0.8] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="ea.png" alt="" class="h-[13rem] aspect-square object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="Xbox-Logo.png" alt="" class="h-[13rem] aspect-[1.15] object-contain object-center shrink-0 max-w-full my-auto">
+            </div>
+            <div class="flex space-x-16">
+                <!-- Duplicate images for seamless loop -->
+                <img loading="lazy" src="big.jpg" alt="" class="h-[13rem] aspect-[1.11] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="ea.png" alt="" class="h-[13rem] aspect-square object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="gameloft.png" alt="" class="h-[13rem] aspect-[0.94] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="fifa.jpg" alt="" class="h-[13rem] aspect-[0.94] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="NBA.png" alt="" class="h-[13rem] aspect-[0.82] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="psp.jpg" alt="" class="h-[13rem] aspect-[0.93] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="unity.jpg" alt="" class="h-[13rem] aspect-[0.8] object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="ea.png" alt="" class="h-[13rem] aspect-square object-contain object-center shrink-0 max-w-full my-auto">
+                <img loading="lazy" src="Xbox-Logo.png" alt="" class="h-[13rem] aspect-[1.15] object-contain object-center shrink-0 max-w-full my-auto">
+            </div>
+        </div>
+    </section>
+    
+
+    <section class="md:flex flex justify-between pt-10 pb-10 sm-text-gray-700 grid grid-cols-1 p-5">
+        <div>
+            <img src="banner8.jpg" alt="" class="w-[150rem]">
+        </div>
+
+       <div class="p-5 justify-around items-center leading-[2]">
+        <p>Welcome to <span class="font-bold text-2xl">Gamer</span>, your ultimate gaming hub! Whether you're a casual player or a hardcore gamer, we’ve got something for everyone. Our mission is to deliver the latest news, reviews, walkthroughs, and content to keep you on top of the gaming world.
+
+            We’re here to build a vibrant community for sharing experiences, tips, and discussions. Join us, and let’s explore the exciting world of gaming together!
+            </p>
+
+           <div class="flex">
+
+            <div class="flex items-center m-5 border w-[10rem] ">
+                <h1 class="pl-2 font-bold">Best Games</h1>
+                <i class="fa-solid fa-gamepad pl-5"></i>
+            </div>
+
+            <div class="flex items-center m-5 border w-[10rem]">
+                <h1 class="pl-2 font-bold">Free Shipping</h1>
+                <i class="fa-solid fa-truck pl-5"></i>
+            </div>
+           </div> 
+         
+       </div>
+    </section>
+
+    <section class=" bg-gray-200 flex h-[23rem] pt-5">
+
+        <div class="relative">
+            <img src="price-removebg-preview.png" alt="" class="w-[100rem]">
+            <div class="absolute inset-0 justify-center">
+            <img src="R.png" alt="" class="w-[15rem] pt-[10rem] ">
+            </div>
+        </div>
+
+        <div>    
+        <h1 class="text-2xl font-bold" >Exclusive Discount Offer!</h1>
+        <p class="leading-[2] pt-5">
+            Get your hands on <span class="font-bold">Call of Duty Modern Warfare PS4</span> at a limited-time discount! Don’t miss out on this amazing deal—perfect for gamers looking to upgrade their gear without breaking the bank. Grab yours now before the offer ends!</p>
+        <div class="pt-5 pl-[10rem]">
+           <input type="email" name="" id="" placeholder="Enter email" class="border w-[20rem] h-[2rem]"> <button class="border bg-black text-white w-[5rem] h-[2rem] hover:bg-blue-700">Send</button>
+        </div>
+
+       
+    </div>
+
+    </section>
+
+    <section>
+        <div class=" grid grid-cols-2 gap-4 pt-10 pb-10 pb-10 md:grid-cols-2 gap-5 lg:grid-cols-4 sm:grid-cols-1 items-center p-5">
+
+            <div>
+                <img src="Call of Duty WW2 .jpg" alt="" class="hover:scale-110">
+                <h1 class="pl-10 pt-2 font-bold">Call of Duty WW2</h1>
+                <div class="pl-10 items-center pt-2">
+                <button class="border w-[5rem] hover:bg-black hover:text-white">$50.00</button>
+                </div>
+            </div>
+
+            <div>
+                <img src="Cyberpunk.jpg" alt="" class="hover:scale-110">
+                <h1 class="pl-10 pt-2 font-bold">Cyberpunk</h1>
+                <div class="pl-10 items-center pt-2">
+                <button  class="border w-[5rem] hover:bg-black hover:text-white">$30.00</button>
+            </div>
+            </div>
+
+            <div>
+                <img src="shop1.jpg" alt="" class="w-[18rem] h-[20rem] hover:scale-110">
+                <h1 class="pl-10 pt-2 font-bold">Fifa 23</h1>
+                <div class="pl-10 items-center pt-2">
+                <button  class="border w-[5rem] hover:bg-black hover:text-white">$60.00</button>
+            </div>
+            </div>
+
+            <div>
+                <img src="Destiny.jpg" alt="" class="hover:scale-110">
+                <h1 class="pl-10 pt-2 font-bold">Destiny</h1>
+                <div class="pl-10 items-center pt-2">
+                <button  class="border w-[5rem] hover:bg-black hover:text-white">$30.00</button>
+            </div>
+            </div>
+
+            <div>
+                <img src="Doom.jpg" alt="" class="hover:scale-110">
+                <h1 class="pl-10 pt-2 font-bold">Doom</h1>
+                <div class="pl-10 items-center pt-2">
+                <button  class="border w-[5rem] hover:bg-black hover:text-white">25.00</button>
+            </div>
+            </div>
+
+            <div>
+                <img src="Ghost Recon.jpg" alt="" class="hover:scale-110 w-[18rem] h-[18rem]">
+                <h1 class="pl-10 pt-2 font-bold">Ghost Recon</h1>
+                <div class="pl-10 items-center pt-2">
+                <button  class="border w-[5rem] hover:bg-black hover:text-white">$50.00</button>
+            </div>
+            </div>
+
+            <div>
+                <img src="Metro Redux.jpg" alt="" class="hover:scale-110">
+                <h1 class="pl-10 pt-2 font-bold">Metro Redux</h1>
+                <div class="pl-10 items-center pt-2">
+                <button  class="border w-[5rem] hover:bg-black hover:text-white">$35.00</button>
+            </div>
+            </div>
+
+            <div>
+                <img src="World War Z.jpg" alt="" class="hover:scale-110">
+                <h1 class="pl-10 pt-2 font-bold">World War Z</h1>
+                <div class="pl-10 items-center pt-2">
+                <button  class="border w-[5rem] hover:bg-black hover:text-white">$55.00</button>
+            </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="lists">
+        <div class="list">
+            <img src="banner.jpg" alt="" >
+            <img src="banner1.jpg" alt="">
+            <img src="banner2.jpg" alt="">
+            <img src="banner3.jpg" alt="">
+            <img src="banner4.jpg" alt="">
+            <img src="banner5.jpg" alt="">
+            <img src="banner67.jpg" alt="">
+            <img src="banner.jpg" alt="" >
+            <img src="banner8.jpg" alt="">
+            <img src="banner.jpg" alt="" >
+
+        </div>
+    </section>
+
+    <!-- Responsive Footer Section -->
+    <footer class="bg-black text-white pt-10 pb-5">
+        <!-- Newsletter Section -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-lg font-semibold mb-4">Subscribe to the latest Newsletters</h2>
+                <form class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0">
+                    <input type="email" placeholder="Your email" class="px-4 py-2 w-full md:w-auto rounded-md md:rounded-l-md focus:outline-none text-black">
+                    <button type="submit" class="bg-red-600 hover:bg-blue-500 text-white px-4 py-2 w-full md:w-auto rounded-md md:rounded-r-md">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+    
+            <!-- Footer Content -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mt-10">
+                <!-- About Company -->
+                <div>
+                    <h3 class="font-semibold mb-3">About Company</h3>
+                    <p class="text-sm">Lorem ipsum dor amet Lorem ipsum dor amet Lorem ipsum dor amet Lorem ipsum dor amet</p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-white hover:text-gray-400">
+                            <!-- Social Icons (Use Font Awesome) -->
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-gray-400">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-gray-400">
+                            <i class="fab fa-google"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-gray-400">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+    
+                <!-- Services -->
+                <div>
+                    <h3 class="font-semibold mb-3">Services</h3>
+                    <ul class="text-sm space-y-2">
+                        <li><a href="#" class="hover:text-gray-400">Home</a></li>
+                        <li><a href="#" class="hover:text-gray-400">About Us</a></li>
+                        <li><a href="#" class="hover:text-gray-400">Services</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-semibold mb-3">Quick Links</h3>
+                    <ul class="text-sm space-y-2">
+                        <li><a href="#" class="hover:text-gray-400">Home</a></li>
+                        <li><a href="#" class="hover:text-gray-400">About Us</a></li>
+                        <li><a href="#" class="hover:text-gray-400">Services</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="font-semibold mb-3">Contact Info</h3>
+                    <p class="text-sm">📍  Accra, Ghana</p>
+                    <p class="text-sm">📧 emma141509@gmail.com</p>
+                    <p class="text-sm">📞 +233 550 122 715</p>
+                </div>
+            </div>
+        </div>
+    
+        <!-- Footer Bottom -->
+        <div class="mt-10 border-t border-red-700 pt-4">
+            <p class="text-center text-sm">© Copyright 2025. All Rights Reserved</p>
+        </div>
+    </footer>
+    
+    <script src="app.js"></script>
+</body>
+</html>
