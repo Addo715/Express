@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="app.js"></script>
+
+
+
+</head>
+<body>
+
+    <div class="flex items-center justify-between bg-black bg-opacity-50 px-6 py-4">
+        <div class="flex items-center">
+            <img src="LOGO-removebg-preview.png" alt="Logo" class="w-10 h-10 mr-2">
+            <span class="text-white text-2xl font-bold">KAWOLEGAL</span>
+        </div>
+
+        <!-- Desktop Menu -->
+        <ul class="hidden md:flex space-x-6 text-white">
+            <li><a href="new.html" class="hover:text-red-400">Home</a></li>
+            <li><a href="start.html" class="hover:text-red-400">Startups</a></li>
+            <li><a href="register.html" class="hover:text-red-400">Register</a></li>
+            <li><a href="Login.html" class="hover:text-red-400">Login</a></li>
+        </ul>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden text-white text-2xl focus:outline-none">
+            ☰
+        </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden absolute top-16 left-0 w-full bg-black bg-opacity-90 text-white flex flex-col items-center py-4 space-y-4 md:hidden z-50">
+        <a href="new.html" class="hover:text-red-400">Home</a>
+        <a href="start.html" class="hover:text-red-400">Startups</a>
+        <a href="register.html" class="hover:text-red-400">Register</a>
+        <a href="Login.html" class="hover:text-red-400">Login</a>
+    </div>
+
+
+    <div>
+        <div class="flex m-5 items-center justify-center">
+        <input class="border w-[50rem] h-[3rem]" type="text " placeholder="search startups by name or industry">
+        <div class="rounded bg-blue-400 text-white h-[3rem] items-center p-1">
+            <i class="fa-solid fa-magnifying-glass p-2"></i>
+            <button class="">Search</button>
+
+        </div>
+           
+        </div>  
+    </div>
+
+    <div>
+        <div class="flex items-center justify-center">
+            <div>
+            <img src="1.png" alt="" class="w-[15rem]">
+            </div>
+            
+
+            <div class="pl-5">
+                <h1 class="text-blue-400 text-4xl">Think and Zoom</h1>
+                    <p class="pb-5">Providing solutions for visually impaired, such as mind-controlled zooming and wearable contolled zooming</p>
+                    <button class="border">See Full details</button> 
+            </div>
+            
+        </div>
+
+        <div class="flex items-center justify-center pt-5">
+            <div>
+            <img src="2.png" alt="" class="w-[15rem]">
+            </div>
+            
+
+            <div class="pl-5">
+                <h1 class="text-blue-400 text-4xl">Slatecube</h1>
+                    <p class="pb-5">Slatecube helps seekers develop job-relavant kilss, gain work experince and land well paying jobs through <br> world-class up skilling courses and virtual interships</p>
+                    <button class="border">See Full details</button> 
+            </div>
+        </div>
+
+        <div class="flex items-center justify-center pt-5">
+            <div>
+            <img src="3.png" alt="" class="w-[15rem]">
+            </div>
+            
+
+            <div class="pl-5">
+                <h1 class="text-blue-400 text-4xl">Academy Name</h1>
+                    <p class="pb-5">Trains world class software developers in Ghana and matches them to employment oppurtunities</p>
+                    <button class="border">See Full details</button> 
+            </div>
+        </div>
+        
+    </div>
+
+     <!-- Footer -->
+     <footer class="text-center py-4 bg-black text-white">
+        <p>© 2017 KawoLegal. All Rights Reserved</p>
+        <div class="mt-2 flex justify-center space-x-4">
+            <a href="#" class="text-white hover:text-blue-400">🌐</a>
+            <a href="#" class="text-white hover:text-blue-400">📘</a>
+            <a href="#" class="text-white hover:text-blue-400">📷</a>
+            <a href="#" class="text-white hover:text-blue-400">🔗</a>
+        </div>
+    </footer>
+    
+    
+</body>
+</html>

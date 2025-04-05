@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KawoLegal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="app.js"></script>
+</head>
+<body class="bg-gray-900">
+
+    <div class="relative h-screen bg-[url('home.jpg')] bg-cover bg-center">
+        <!-- Gradient Overlay (Set lower z-index) -->
+        <div class="absolute inset-0 bg-black bg-opacity-50 z-0"></div>
+    
+        <!-- Navbars (Set higher z-index) -->
+        <div class="relative z-10 flex items-center justify-between bg-black bg-opacity-50 px-6 md:px-16 py-4">
+            <div class="flex items-center">
+                <img src="LOGO-removebg-preview.png" alt="Logo" class="w-10 h-10 mr-2">
+                <span class="text-white text-2xl font-bold">KAWOLEGAL</span>
+            </div>
+    
+            <ul class="hidden md:flex space-x-6 text-white">
+                <li><a href="new.html" class="hover:text-red-400">Home</a></li>
+                <li><a href="start.html" class="hover:text-red-400">Startups</a></li>
+                <li><a href="register.html" class="hover:text-red-400">Register</a></li>
+                <li><a href="Login.html" class="hover:text-red-400">Login</a></li>
+            </ul>
+    
+            <!-- <button class="md:hidden text-white text-2xl focus:outline-none" id="menu-btn">
+                ☰
+            </button> -->
+        </div>
+    </div>
+
+       <!-- Mobile Dropdown Menu -->
+       <div class="hidden absolute top-16 left-0 w-full bg-black bg-opacity-90 text-white flex flex-col items-center py-4 space-y-4 md:hidden z-50" id="mobile-menu">
+        <a href="new.html" class="hover:text-red-400">Home</a>
+        <a href="start.html" class="hover:text-red-400">Startups</a>
+        <a href="register.html" class="hover:text-red-400">Register</a>
+        <a href="Login.html" class="hover:text-red-400">Login</a>
+    </div>
+</div>
+
+
+        <!-- Hero Content -->
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-white text-center px-6">
+            <h1 class="text-4xl md:text-6xl font-bold">KAWOLEGAL</h1>
+            <p class="mt-4 text-lg md:text-xl max-w-2xl">A collaborative ecosystem for problem solvers and support for Startups.</p>
+            <a href="#" class="mt-6 px-6 py-3 bg-blue-500 hover:bg-blue-600 text-white font-semibold text-lg rounded-lg shadow-lg">Register Now!</a>
+        </div>
+    </div>
+
+    
+
+    <!-- Footer -->
+    <footer class="text-center py-4 bg-black text-white">
+        <p>© 2017 KawoLegal. All Rights Reserved</p>
+        <div class="mt-2 flex justify-center space-x-4">
+            <a href="#" class="text-white hover:text-blue-400">🌐</a>
+            <a href="#" class="text-white hover:text-blue-400">📘</a>
+            <a href="#" class="text-white hover:text-blue-400">📷</a>
+            <a href="#" class="text-white hover:text-blue-400">🔗</a>
+        </div>
+    </footer>
+
+    <!-- Corrected JavaScript for Mobile Menu -->
+    <script>
+       
+    </script>
+
+</body>
+</html>
